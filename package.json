@@ -30,7 +30,7 @@
 		"prepublishOnly": "Build 'Source/**/*.ts'"
 	},
 	"devDependencies": {
-		"@playform/build": "0.3.4"
+		"@playform/build": "0.3.6"
 	},
 	"publishConfig": {
 		"access": "public",
